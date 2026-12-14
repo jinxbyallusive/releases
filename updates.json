@@ -1,0 +1,9 @@
+{
+  "version": "0.1.8",
+  "app": {
+    "version": "0.1.8",
+    "asset": "jinx.exe",
+    "sha256": "ba2e4ca9f1a3eb83936214d298f590af22a39dbd43aa08572e13acc3a8010a72",
+    "bytes": 177357454
+  }
+}
